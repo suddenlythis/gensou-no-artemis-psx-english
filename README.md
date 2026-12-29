@@ -1,4 +1,4 @@
-# Gensou no Artemis (PS1) English translation v1.0
+# Gensou no Artemis (PS1) English translation v1.0.1
 
 An unofficial fan translation patch for **Gensou no Artemis: Actress School Mystery Adventure** (Gensou no Artemis / 幻想のアルテミス).
 It contains only the changes to the game's files, not the game. You need your own copy of
@@ -8,7 +8,7 @@ Gensou no Artemis is a detective adventure game from Astrovision, published by S
 
 Kyoichi Kusakabe is a university student who has just inherited his late father's seedy little detective office and cannot decide whether to close it. Then Eriko Ikoma, chairwoman of the Ikoma Actress School, walks in with her chatty young relative Ryoko. Kaoru Takahara, a star second-year student at the school, fell from the roof of a school building. The police call it suicide, there was no note, and the school is in an uproar. Kyoichi is to find out why. He moves into the girls' dorm as a temporary instructor, with Ryoko as his self-appointed assistant, and starts asking questions.
 
-**[Download the patch (v1.0)](https://github.com/suddenlythis/gensou-no-artemis-psx-english/releases/tag/v1.0)**
+**[Download the patch (v1.0.1)](https://github.com/suddenlythis/gensou-no-artemis-psx-english/releases/tag/v1.0.1)**
  · [How to install](INSTALL.md) · [Checksums](SHA1SUMS.txt)
 
 <p align="center">
@@ -17,7 +17,7 @@ Kyoichi Kusakabe is a university student who has just inherited his late father'
 
 ## Progress
 
-Version 1.0: the whole game in English, from the prologue and the five routes to the menus, the pictures with text and the staff roll.
+Version 1.0.1: the whole game in English, from the prologue and the five routes to the menus, the pictures with text and the staff roll.
 
 | Area | Status | Details |
 |---|---|---|
@@ -102,6 +102,7 @@ If you find a problem, please open an issue and say where in the game it happene
 
 | Version | Date | Notes |
 |---|---|---|
+| v1.0.1 | 2026-12-29 | Fixes the game freezing at the first line of text in Beetle PSX HW in RetroArch, both after skipping the prologue and when starting from it. v1.0 works fine in other emulators such as DuckStation but was not working in Beetle PSX HW. The title screen credit now reads v1.0.1. |
 | v1.0 | 2026-12-24 | First release. The whole game in English. |
 
 ---

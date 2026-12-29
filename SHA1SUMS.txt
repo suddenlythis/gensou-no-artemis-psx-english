@@ -1,13 +1,13 @@
-Gensou no Artemis: Actress School Mystery Adventure (PS1) - English translation v1.0 - SHA-1 checksums
+Gensou no Artemis: Actress School Mystery Adventure (PS1) - English translation v1.0.1 - SHA-1 checksums
 
 The release download
-963e23f7a5a5b6fbc14bf2ee802dc606726bf551  GensouNoArtemis-EN-v1.0.zip
+f2f0d6d47cc9e78b9e41ccdbd7081f6a20ff5235  GensouNoArtemis-EN-v1.0.1.zip
 
 Files inside the zip
-47869c635328ff9f17ed8263cc492ff4a52d47be  GensouNoArtemis-EN-v1.0.xdelta
+6b7f7aa4526156f464d52c138ec94b3c7355b4ce  GensouNoArtemis-EN-v1.0.1.xdelta
 
 Your original files
 b0026578305428fe8399e73a56bf68929a3fcff9  Gensou no Artemis (Japan).bin
 
 After patching
-0ce2813450207aa72f9637d26fec87df9f9cef03  Gensou no Artemis (English).bin
+93b7d18bf80af8469a5756e7c1ae40c9b29d7c63  Gensou no Artemis (English).bin
